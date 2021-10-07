@@ -1,6 +1,6 @@
 Welcome to the TEDR wiki!
 
-!e xdy <mod> <description>
+!e xdy \<mod\> \<description\>
 
 !e - Bot will trigger when the message begins with this
 xdy - Quantity and amount of sides, e.g. "1d6" (1 six sided die)
