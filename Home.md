@@ -9,7 +9,6 @@ description - Optional description for the roll, input should have no spaces, e.
 
 The bot will bold any duplicate rolls found whether they are doubles, triples, quadruples, etc.
 
-Example output for:
-!e 3d6 2 Eddie
+Example output for "!e 3d6 2 Init(Eddie)":
 
 ![](https://preview.redd.it/mlzcqe81rur71.png?width=165&format=png&auto=webp&s=3238396391db2379b98068b3bf8352659805adcc)
